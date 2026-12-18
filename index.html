@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  </head>
+  <body>
+    <main id="app">
+      <header class="head">
+        <div class="brand">
+          <h1 class="title">2048</h1>
+          <p class="tagline" id="tagline">合并数字，冲向 2048</p>
+        </div>
+        <div class="scores">
+          <div class="score">
+            <span class="score-label" id="score-label">分数</span>
+            <span class="score-value" id="score">0</span>
+          </div>
+          <div class="score">
+            <span class="score-label" id="best-label">最高</span>
+            <span class="score-value" id="best">0</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="toolbar">
+        <div class="toolbar-top">
+          <div class="toolbar-hint" id="hint"></div>
+          <div class="size-seg" id="size-seg" role="group">
+            <button type="button" class="size-opt" data-size="4">4×4</button>
+            <button type="button" class="size-opt" data-size="5">5×5</button>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" id="undo" disabled>撤销</button>
+          <button type="button" id="restart">新游戏</button>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="board" id="board">
+          <div class="grid" id="grid" aria-hidden="true"></div>
+          <div class="tiles" id="tiles"></div>
+          <div class="overlay" id="overlay" hidden>
+            <div class="overlay-card">
+              <div class="overlay-emoji" id="overlay-emoji">🎉</div>
+              <h2 class="overlay-title" id="overlay-title">你赢了！</h2>
+              <p class="overlay-sub" id="overlay-sub">已经合成 2048，继续挑战更高分</p>
+              <div class="overlay-actions">
+                <nt-button id="overlay-keep" variant="tonal">继续挑战</nt-button>
+                <nt-button id="overlay-restart">再来一局</nt-button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <span id="moves">已走 0 步</span>
+        <span class="foot-dot">·</span>
+        <span id="status">合并相同数字，得分翻倍</span>
+      </footer>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
