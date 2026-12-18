@@ -240,7 +240,7 @@
   color: var(--nt-on-primary);
   background: var(--nt-surface-container);
   will-change: left, top, transform, opacity;
-  transition: left 150ms cubic-bezier(0.25, 0.8, 0.35, 1), top 150ms cubic-bezier(0.25, 0.8, 0.35, 1);
+  transition: all 150ms cubic-bezier(0.25, 0.8, 0.35, 1);
 }
 
 .tile.small-text {
@@ -249,7 +249,7 @@
 
 .tile.fade {
   opacity: 0;
-  transition: left 150ms cubic-bezier(0.25, 0.8, 0.35, 1), top 150ms cubic-bezier(0.25, 0.8, 0.35, 1), opacity 110ms linear 60ms;
+  transition: all 150ms cubic-bezier(0.25, 0.8, 0.35, 1), opacity 110ms linear 60ms;
 }
 
 .tile.spawn {
