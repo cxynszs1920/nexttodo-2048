@@ -2,7 +2,7 @@
   "name": { "zh": "2048", "en": "2048" },
   "description": { "zh": "经典数字合并小游戏，滑动方块冲向 2048", "en": "The classic sliding number puzzle — merge tiles to reach 2048" },
   "author": { "name": "cxynszs1920", "url": "https://github.com/cxynszs1920" },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api": "1.0",
   "categories": ["tool"],
   "icon": "icon.svg",
